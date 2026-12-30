@@ -108,6 +108,35 @@ nav a:hover,
     letter-spacing: 2px;
 }
 
+#service {
+    display: flex;
+    margin: auto;
+    justify-content: center;
+}
+
+.card-main {
+
+    width: 1200px;
+    height: 600px;
+    display: grid;
+    grid-column: auto;
+
+    
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: auto 0;
+    background-color: #b8b9b9;
+}
+
+.services-card {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    background-color: #167b58;
+
+}
+
 h1,
 h2,
 h3,
@@ -726,6 +755,8 @@ blockquote {
     .benefit-grid {
         grid-template-columns: 1fr;
     }
+
+
 
     .section {
         padding: 65px 0;
